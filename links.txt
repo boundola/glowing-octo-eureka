@@ -1,1 +1,2 @@
-https://kick.bhalocast.com:7059/hls/dxwillo2.m3u8?md5=Vew3J7biBRLYTyAmXk8AbQ&expires=1772713365&ch=dxwillo2&s=bd32d4d00c6d6ca15758130129e434a8
+https://jan.bhalocast.com:7059/hls/str1crow.m3u8?md5=kH-vXYY_GbGhFor0H4EJEw&expires=1772714264&ch=str1crow&s=05ca6c55855d64346d50e0383b8c160b
+https://jan.bhalocast.com:7059/hls/str1crow.m3u8?md5=kH-vXYY_GbGhFor0H4EJEw&expires=1772714264&ch=str1crow&s=05ca6c55855d64346d50e0383b8c160b
